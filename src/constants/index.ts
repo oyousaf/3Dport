@@ -189,7 +189,7 @@ export const projects: Project[] = [
     slug: "beds4u",
     title: "Beds4U",
     desc: "A fully fledged e-commerce storefront for a British bed manufacturer.",
-    subdesc: "Built with Next.js 15, React 19, TypeScript, Tailwind CSS 3, Motion, Three.js, and Medusa v2.",
+    subdesc: "Built with Next.js 16, React 19, TypeScript, Tailwind CSS 3, Motion, Three.js, and Medusa v2.",
     href: "https://saeed.hxmza.uk",
     favicon: "https://saeed.hxmza.uk/icon?6a9f627ae4bfd8ac",
     accent: "#3c3938",
