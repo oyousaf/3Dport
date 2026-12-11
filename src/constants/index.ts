@@ -230,17 +230,6 @@ export const projects: Project[] = [
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion", "shadcn/ui"],
   },
   {
-    slug: "ace-motor-sales",
-    title: "Ace Motor Sales",
-    desc: "A dynamic website showcasing cars for sale, tailored for a local dealership.",
-    subdesc: "Engineered through the integration of Next.js, React 19, Tailwind CSS, and Motion.",
-    href: "https://acemotorsales.uk",
-    favicon: "https://acemotorsales.uk/favicon.ico",
-    accent: "#1c0809",
-    texture: "/textures/project/project9.webp",
-    tags: ["Next.js", "React", "Tailwind CSS", "Motion"],
-  },
-  {
     slug: "sticky-notes",
     title: "Sticky Notes",
     desc: "A user-friendly note-taking app with colour-coded organisation features.",
